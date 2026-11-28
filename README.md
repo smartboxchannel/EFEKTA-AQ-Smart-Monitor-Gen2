@@ -2,7 +2,7 @@
 
 ![EFEKTA-AQ-Smart-Monitor-Gen2](https://raw.githubusercontent.com/smartboxchannel/EFEKTA-AQ-Smart-Monitor-Gen2/refs/heads/main/Images/300.png)
 
-![EFEKTA-AQ-Smart-Monitor-Gen2](https://github.com/smartboxchannel/EFEKTA-AQ-Smart-Monitor-Gen2/blob/main/Images/3.jpg)
+![EFEKTA-AQ-Smart-Monitor-Gen2](https://raw.githubusercontent.com/smartboxchannel/EFEKTA-AQ-Smart-Monitor-Gen2/refs/heads/main/Images/3.jpg)
 
 
 Телеграм чат DIY Devices - https://t.me/diy_devices
