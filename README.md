@@ -1,6 +1,6 @@
 # EFEKTA AQ Smart Monitor Gen2
 
-![EFEKTA-AQ-Smart-Monitor-Gen2](https://raw.githubusercontent.com/smartboxchannel/EFEKTA-AQ-Smart-Monitor-Gen2/refs/heads/main/Images/300.png)
+![EFEKTA-AQ-Smart-Monitor-Gen2](https://raw.githubusercontent.com/smartboxchannel/EFEKTA-AQ-Smart-Monitor-Gen2/refs/heads/main/Images/33.jpg)
 
 ![EFEKTA-AQ-Smart-Monitor-Gen2](https://raw.githubusercontent.com/smartboxchannel/EFEKTA-AQ-Smart-Monitor-Gen2/refs/heads/main/Images/3.jpg)
 
