@@ -201,7 +201,7 @@
                     "type": "select",
                     "enum": {
                         "5": "5sec",
-                        "30": "30sec"
+                        "30": "10sec"
                     }
                 },
 				"light": [
