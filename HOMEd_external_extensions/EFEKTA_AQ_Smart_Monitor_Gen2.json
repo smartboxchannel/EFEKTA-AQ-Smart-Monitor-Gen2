@@ -1,0 +1,382 @@
+{
+    "EFEKTA": [
+        {
+            "description": "CO2, VOC Index, illuminance Smart Monitor, RGB indicator",
+            "modelNames": [
+                "EFEKTA_AQ_Smart_Monitor_Gen2"
+            ],
+            "exposes": [
+			    "identify",
+                "co2",
+                "temperature",
+                "humidity",
+                "voc",
+                "light",
+                "illuminance",
+                "lifeTime",
+                "luxFactor",
+                "nightBacklight",
+                "nightBacklightOn",
+                "nightBacklightOff",
+                "readInterval",
+                "setAltitude",
+                "temperatureOffset",
+                "humidityOffset",
+                "co2AutoCalibration",
+                "co2CalibrationOnFreshAir",
+                "co2FactoryReset",
+                "co2CalibrationManual",
+                "relayInvert",
+                "co2Relay",
+                "co2High",
+                "co2Low",
+                "vocRelay",
+                "vocHigh",
+                "vocLow"
+            ],
+            "options": {
+                "customAttributes_1": {
+					"identify": {
+                        "type": "enum",
+                        "clusterId": 3,
+                        "attributeId": 0,
+                        "dataType": 33,
+                        "action": true
+                    },
+                    "lifeTime": {
+                        "type": "value",
+                        "clusterId": 10,
+                        "attributeId": 409,
+                        "dataType": 35
+                    },
+                    "luxFactor": {
+                        "type": "value",
+                        "clusterId": 1024,
+                        "attributeId": 784,
+                        "dataType": 57,
+                        "action": true
+                    },
+                    "nightBacklight": {
+                        "type": "bool",
+                        "clusterId": 1024,
+                        "attributeId": 1025,
+                        "dataType": 16,
+                        "action": true
+                    },
+                    "nightBacklightOn": {
+                        "type": "value",
+                        "clusterId": 1024,
+                        "attributeId": 1029,
+                        "dataType": 32,
+                        "action": true
+                    },
+                    "nightBacklightOff": {
+                        "type": "value",
+                        "clusterId": 1024,
+                        "attributeId": 1030,
+                        "dataType": 32,
+                        "action": true
+                    }
+                },
+                "customAttributes_2": {
+                    "readInterval": {
+                        "type": "value",
+                        "clusterId": 1037,
+                        "attributeId": 513,
+                        "dataType": 33,
+                        "action": true
+                    },
+                    "setAltitude": {
+                        "type": "value",
+                        "clusterId": 1037,
+                        "attributeId": 517,
+                        "dataType": 33,
+                        "action": true
+                    },
+                    "co2AutoCalibration": {
+                        "type": "bool",
+                        "clusterId": 1037,
+                        "attributeId": 1026,
+                        "dataType": 16,
+                        "action": true
+                    },
+                    "co2CalibrationOnFreshAir": {
+                        "type": "bool",
+                        "clusterId": 1037,
+                        "attributeId": 514,
+                        "dataType": 16,
+                        "action": true
+                    },
+                    "co2FactoryReset": {
+                        "type": "bool",
+                        "clusterId": 1037,
+                        "attributeId": 518,
+                        "dataType": 16,
+                        "action": true
+                    },
+                    "co2CalibrationManual": {
+                        "type": "value",
+                        "clusterId": 1037,
+                        "attributeId": 519,
+                        "dataType": 33,
+                        "action": true
+                    },
+                    "co2Relay": {
+                        "type": "bool",
+                        "clusterId": 1037,
+                        "attributeId": 544,
+                        "dataType": 16,
+                        "action": true
+                    },
+                    "co2High": {
+                        "type": "value",
+                        "clusterId": 1037,
+                        "attributeId": 545,
+                        "dataType": 33,
+                        "action": true
+                    },
+                    "co2Low": {
+                        "type": "value",
+                        "clusterId": 1037,
+                        "attributeId": 546,
+                        "dataType": 33,
+                        "action": true
+                    }
+                },
+                "customAttributes_3": {
+                    "voc": {
+                        "type": "value",
+                        "clusterId": 12,
+                        "attributeId": 85,
+                        "dataType": 57
+                    },
+                    "relayInvert": {
+                        "type": "bool",
+                        "clusterId": 12,
+                        "attributeId": 549,
+                        "dataType": 16,
+                        "action": true
+                    },
+                    "vocRelay": {
+                        "type": "bool",
+                        "clusterId": 12,
+                        "attributeId": 544,
+                        "dataType": 16,
+                        "action": true
+                    },
+                    "vocHigh": {
+                        "type": "value",
+                        "clusterId": 12,
+                        "attributeId": 545,
+                        "dataType": 33,
+                        "action": true
+                    },
+                    "vocLow": {
+                        "type": "value",
+                        "clusterId": 12,
+                        "attributeId": 546,
+                        "dataType": 33,
+                        "action": true
+                    }
+                },
+                "customAttributes_4": {
+                    "temperatureOffset": {
+                        "type": "value",
+                        "clusterId": 1026,
+                        "attributeId": 528,
+                        "dataType": 41,
+                        "divider": 10,
+                        "action": true
+                    },
+                    "humidityOffset": {
+                        "type": "value",
+                        "clusterId": 1029,
+                        "attributeId": 528,
+                        "dataType": 41,
+                        "action": true
+                    }
+                },
+				"identify": {
+                    "type": "select",
+                    "enum": {
+                        "5": "5sec",
+                        "30": "30sec"
+                    }
+                },
+				"light": [
+                    "level"
+                ],
+                "lifeTime": {
+                    "type": "sensor",
+                    "unit": "h"
+                },
+				"voc": {
+                    "type": "sensor",
+                    "unit": "Index Point"
+                },
+                "luxFactor": {
+                    "type": "number",
+                    "min": 0,
+                    "max": 10,
+                    "step": 0.5
+                },
+                "nightBacklight": {
+                    "type": "toggle"
+                },
+                "nightBacklightOn": {
+                    "type": "number",
+                    "min": 0,
+                    "max": 23,
+                    "unit": "h"
+                },
+                "nightBacklightOff": {
+                    "type": "number",
+                    "min": 0,
+                    "max": 23,
+                    "unit": "h"
+                },
+                "readInterval": {
+                    "type": "number",
+                    "min": 15,
+                    "max": 300,
+                    "unit": "sec"
+                },
+                "setAltitude": {
+                    "type": "number",
+                    "min": 0,
+                    "max": 3000,
+                    "unit": "m."
+                },
+                "temperatureOffset": {
+                    "type": "number",
+                    "min": -10,
+                    "max": 10,
+                    "step": 0.1,
+                    "unit": "°C"
+                },
+                "humidityOffset": {
+                    "type": "number",
+                    "min": -50,
+                    "max": 50,
+                    "step": 1,
+                    "unit": "%"
+                },
+                "co2AutoCalibration": {
+                    "type": "toggle"
+                },
+                "co2CalibrationOnFreshAir": {
+                    "type": "toggle"
+                },
+                "co2FactoryReset": {
+                    "type": "toggle"
+                },
+                "co2CalibrationManual": {
+                    "type": "number",
+                    "min": 0,
+                    "max": 5000,
+                    "unit": "ppm"
+                },
+				"relayInvert": {
+                    "type": "toggle"
+                },
+                "co2Relay": {
+                    "type": "toggle"
+                },
+                "co2High": {
+                    "min": 400,
+                    "max": 5000
+                },
+                "co2Low": {
+                    "min": 400,
+                    "max": 5000
+                },
+                "vocRelay": {
+                    "type": "toggle"
+                },
+                "vocHigh": {
+                    "min": 0,
+                    "max": 500,
+					"unit": "Index Point"
+                },
+                "vocLow": {
+                    "min": 0,
+                    "max": 500,
+					"unit": "Index Point"
+                }
+            }
+        },
+        {
+            "modelNames": [
+                "EFEKTA_AQ_Smart_Monitor_Gen2"
+            ],
+            "properties": [
+                "illuminance",
+                "status",
+                "level"
+            ],
+			"actions": [
+                "status",
+                "level"
+            ],
+            "bindings": [
+                "illuminance",
+                "status",
+                "level"
+            ],
+            "reportings": [
+                "illuminance",
+                "status",
+                "level"
+            ],
+            "endpointId": 1
+        },
+        {
+            "modelNames": [
+                "EFEKTA_AQ_Smart_Monitor_Gen2"
+            ],
+            "properties": [
+                "co2"
+            ],
+            "bindings": [
+                "co2"
+            ],
+            "reportings": [
+                "co2"
+            ],
+            "endpointId": 2
+        },
+        {
+            "modelNames": [
+                "EFEKTA_AQ_Smart_Monitor_Gen2"
+            ],
+            "properties": [
+                "analogInput"
+            ],
+            "bindings": [
+                "analogInput"
+            ],
+            "reportings": [
+                "analogInput"
+            ],
+            "endpointId": 3
+        },
+        {
+            "modelNames": [
+                "EFEKTA_AQ_Smart_Monitor_Gen2"
+            ],
+            "properties": [
+                "temperature",
+                "humidity"
+            ],
+            "bindings": [
+                "temperature",
+                "humidity"
+            ],
+            "reportings": [
+                "temperature",
+                "humidity"
+            ],
+            "endpointId": 4
+        }
+    ]
+}
